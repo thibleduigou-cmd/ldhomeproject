@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rénovation Lorient | LD Home Project – Devis Gratuit</title>
+<meta name="description" content="Rénovation de maison et appartement à Lorient (56100). LD Home Project vous met en relation avec les meilleurs artisans locaux. Devis gratuit, 0€ de frais.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ldhomeproject.fr/renovation-lorient">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Rénovation à Lorient",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "LD Home Project",
+    "url": "https://ldhomeproject.fr",
+    "telephone": "0619567595",
+    "address": {"@type": "PostalAddress", "addressLocality": "Lorient", "postalCode": "56100", "addressCountry": "FR"}
+  },
+  "areaServed": "Lorient",
+  "description": "Rénovation de maison et appartement à Lorient (56100). LD Home Project vous met en relation avec les meilleurs artisans locaux. Devis gratuit, 0€ de frais."
+}
+</script>
+<style>
+  :root {
+    --navy: #0d1f3c; --navy-mid: #162b50; --gold: #b8975a;
+    --gold-light: #d4b07a; --white: #ffffff; --text-light: #c8d4e8;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Mulish', sans-serif; background: var(--navy); color: var(--white); }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 18px 60px; display: flex; align-items: center; justify-content: space-between;
+    background: rgba(13,31,60,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(184,151,90,0.2);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 12px; }
+  .nav-logo-icon { width: 40px; height: 40px; }
+  .nav-logo-text { display: flex; flex-direction: column; }
+  .nav-logo-text span:first-child { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; letter-spacing: 2px; color: var(--white); text-transform: uppercase; }
+  .nav-logo-text span:last-child { font-size: 0.6rem; font-weight: 600; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { color: var(--text-light); text-decoration: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold) !important; color: var(--navy) !important; padding: 10px 22px; border-radius: 2px; font-weight: 800 !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 60vh; display: flex; align-items: center;
+    padding: 120px 60px 80px;
+    background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(184,151,90,0.08) 0%, transparent 60%),
+      linear-gradient(135deg, #0a1628 0%, #0d1f3c 100%);
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(60deg, transparent, transparent 80px, rgba(184,151,90,0.02) 80px, rgba(184,151,90,0.02) 81px);
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 700px; }
+  .breadcrumb { font-size: 0.7rem; color: var(--text-light); letter-spacing: 2px; margin-bottom: 20px; }
+  .breadcrumb a { color: var(--gold); text-decoration: none; }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 900; line-height: 1.1; margin-bottom: 16px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero-sub { font-size: 1rem; color: var(--gold); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+  .hero p { font-size: 1rem; color: var(--text-light); line-height: 1.8; max-width: 580px; margin-bottom: 36px; }
+  .gold-line { width: 60px; height: 2px; background: var(--gold); margin: 20px 0; }
+  .btn-primary { background: var(--gold); color: var(--navy); padding: 16px 36px; font-size: 0.8rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; border-radius: 2px; display: inline-block; transition: background 0.3s; }
+  .btn-primary:hover { background: var(--gold-light); }
+
+  /* SERVICES */
+  .services-section { padding: 80px 60px; background: var(--navy-mid); }
+  .section-tag { font-size: 0.65rem; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 12px; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 700; margin-bottom: 40px; }
+  .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .service-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(184,151,90,0.15); border-radius: 4px; padding: 28px; display: flex; gap: 18px; transition: border-color 0.3s; }
+  .service-card:hover { border-color: rgba(184,151,90,0.4); }
+  .service-icon { font-size: 1.8rem; flex-shrink: 0; }
+  .service-card h3 { font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .service-card p { font-size: 0.82rem; color: var(--text-light); line-height: 1.6; }
+
+  /* WHY */
+  .why-section { padding: 80px 60px; background: var(--navy); }
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+  .why-card { text-align: center; padding: 32px 24px; background: rgba(255,255,255,0.03); border: 1px solid rgba(184,151,90,0.12); border-radius: 4px; }
+  .why-num { font-family: 'Playfair Display', serif; font-size: 3rem; font-weight: 900; color: var(--gold); display: block; margin-bottom: 12px; }
+  .why-card h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 8px; }
+  .why-card p { font-size: 0.82rem; color: var(--text-light); line-height: 1.6; }
+
+  /* CTA */
+  .cta-section {
+    padding: 80px 60px; text-align: center;
+    background: linear-gradient(135deg, #0a1628 0%, var(--navy-mid) 100%);
+  }
+  .cta-section h2 { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; margin-bottom: 16px; }
+  .cta-section p { font-size: 1rem; color: var(--text-light); margin-bottom: 32px; }
+
+  /* FOOTER */
+  footer { background: #080f1e; padding: 28px 60px; border-top: 1px solid rgba(184,151,90,0.15); display: flex; align-items: center; justify-content: space-between; }
+  .footer-logo { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; }
+  .footer-copy { font-size: 0.75rem; color: var(--text-light); }
+
+  @media (max-width: 768px) {
+    nav { padding: 14px 20px; }
+    .nav-links { display: none; }
+    .hero, .services-section, .why-section, .cta-section { padding: 80px 20px 60px; }
+    .services-grid, .why-grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; gap: 10px; text-align: center; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">
+    <svg class="nav-logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 4L4 18V40H16V28H28V40H40V18L22 4Z" stroke="#b8975a" stroke-width="2" fill="none"/>
+      <rect x="19" y="28" width="6" height="12" fill="#b8975a" opacity="0.3"/>
+      <path d="M14 18L22 11L30 18" stroke="#b8975a" stroke-width="1.5"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span>LD Home Project</span>
+      <span>Courtier en travaux</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Devis gratuit</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a> › Rénovation à Lorient</div>
+    <p class="hero-sub">rénovation Lorient</p>
+    <h1>Rénovation à Lorient <em>avec LD Home Project</em></h1>
+    <div class="gold-line"></div>
+    <p>Vous avez un projet de rénovation à Lorient ou dans le Morbihan ? LD Home Project vous accompagne de A à Z. En tant que courtier en travaux indépendant, nous sélectionnons pour vous les meilleurs artisans locaux, vérifiés et assurés, pour tous vos travaux de rénovation.</p>
+    <a href="index.html#contact" class="btn-primary">Demander un devis gratuit</a>
+  </div>
+</section>
+
+<section class="services-section">
+  <span class="section-tag">Nos prestations</span>
+  <h2 class="section-title">Votre expert en rénovation intérieure & extérieure</h2>
+  <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <div>
+            <h3>Rénovation intérieure</h3>
+            <p>Peinture, revêtements, cloisons, plafonds, électricité, plomberie...</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏗️</div>
+          <div>
+            <h3>Rénovation extérieure</h3>
+            <p>Ravalement de façade, isolation par l'extérieur, toiture, charpente...</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪟</div>
+          <div>
+            <h3>Menuiserie</h3>
+            <p>Portes, fenêtres, volets, parquet, escaliers sur mesure...</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <div>
+            <h3>Second œuvre</h3>
+            <p>Électricité, plomberie, chauffage, climatisation, isolation...</p>
+          </div>
+        </div></div>
+</section>
+
+<section class="why-section">
+  <span class="section-tag">Pourquoi LD Home Project</span>
+  <h2 class="section-title">Votre courtier en travaux à Lorient</h2>
+  <div class="why-grid">
+    <div class="why-card">
+      <span class="why-num">0€</span>
+      <h3>Aucun frais pour vous</h3>
+      <p>Nos honoraires sont intégralement pris en charge par nos artisans partenaires.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-num">1</span>
+      <h3>Interlocuteur unique</h3>
+      <p>Un seul contact pour coordonner tous vos artisans, du début à la fin du chantier.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-num">✓</span>
+      <h3>Artisans vérifiés</h3>
+      <p>Chaque professionnel est sélectionné, vérifié et assuré. Zéro mauvaise surprise.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Votre projet de rénovation Lorient commence ici</h2>
+  <p>Contactez-nous pour un premier échange gratuit et sans engagement. Nous vous rappelons sous 24h.</p>
+  <a href="index.html#contact" class="btn-primary">Demander mon devis gratuit →</a>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-logo">LD Home Project</div>
+    <div style="font-size:0.7rem;color:var(--text-light);letter-spacing:1px;">Courtier en travaux — Lorient (56100)</div>
+  </div>
+  <div class="footer-copy">© 2025 LD Home Project — Tous droits réservés</div>
+</footer>
+</body>
+</html>
